@@ -38,4 +38,7 @@ No caso específico da operação de INSERT, ainda temos a operação de inserç
 Todos os arquivos, em qualquer dos tipos de organização, deverá ter um HEAD contendo informações gerais, tais como, esquema dos registros, tamanhos e localizações relativas dos campos e do registro como um todo (em particular, quando for o caso, ponteiro para as listas, tais como a lista de registros deletados) e timestamps de criação e alteração [[#5](/RenanBasilio/TrabalhosCBD/issues/5)].
 
 
-O Resultado a ser entregue será na forma e um relatório descrevendo: (i) as opções adotada no desenvolvimento dos testes, tais como, o tamanho do bloco de memória adotado, a descrição da base de dados, dos campos chaves, ou não, utilizados em ordenações e funções de Hash, a(s) função(ões) de Hash, a estrutura dos HEADs dos arquivos, etc; (ii) tabelas com os valores dos indicadores de desempenhos levantados durante os testes e (iii) uma conclusão comparativa a respeitos dos resultados obtidos, finalizando com a recomendação de qual organização adotar em quais casos. 
+O Resultado a ser entregue será na forma e um relatório descrevendo: 
+1. as opções adotada no desenvolvimento dos testes, tais como, o tamanho do bloco de memória adotado, a descrição da base de dados, dos campos chaves, ou não, utilizados em ordenações e funções de Hash, a(s) função(ões) de Hash, a estrutura dos HEADs dos arquivos, etc; 
+2. tabelas com os valores dos indicadores de desempenhos levantados durante os testes e 
+3. uma conclusão comparativa a respeitos dos resultados obtidos, finalizando com a recomendação de qual organização adotar em quais casos. 
