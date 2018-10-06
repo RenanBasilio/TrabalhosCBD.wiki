@@ -11,13 +11,13 @@ As três organizações básica de arquivos de registros a serem comparadas são
 
 As operações a serem comparadas são: (i) INSERT, (ii) SELECT, (iii) DELETE. A operação de UPDATE foi considerada como sendo uma deleção seguida de uma inserção e, portanto, não deverá ser avaliada. Para todas as três operações devem ser testada as opções de operação com: 
 
-Um registro individual.
+* Um registro individual.
 
-Um conjunto de registros sem quaisquer relações entre os valores dos seus campos. No caso do SELECT a cláusula seria “WHERE campo IN (conjunto de valores)”.
+* Um conjunto de registros sem quaisquer relações entre os valores dos seus campos. No caso do SELECT a cláusula seria “WHERE campo IN (conjunto de valores)”.
 
-Um conjunto de registros cujos valores de um dos seus campos (chave ou não) pertencem a uma “faixa de valores”. No caso do SELECT a cláusula seria “WHERE campo BETWEEN v_inicial AND v_final”. O campo pode ser chave ou não. No caso do Hash, considere se a função escolhida mantém ou não a ordenação pelo campo/key de hash.
+* Um conjunto de registros cujos valores de um dos seus campos (chave ou não) pertencem a uma “faixa de valores”. No caso do SELECT a cláusula seria “WHERE campo BETWEEN v_inicial AND v_final”. O campo pode ser chave ou não. No caso do Hash, considere se a função escolhida mantém ou não a ordenação pelo campo/key de hash.
 
-Um conjunto de registros cujos valores de um, ou no máximo dois, de seus campos sejam valor fixos. Exemplo, seria “SELECT…WHERE sexo=’F’ AND uf=’RJ’.
+* Um conjunto de registros cujos valores de um, ou no máximo dois, de seus campos sejam valor fixos. Exemplo, seria “SELECT…WHERE sexo=’F’ AND uf=’RJ’.
 
 
 No caso específico da operação de INSERT, ainda temos a operação de inserção da totalidade dos dados de uma relação.
