@@ -15,14 +15,14 @@ As operações a serem comparadas são: (i) INSERT [[#6](/RenanBasilio/Trabalhos
 
 * Um registro individual. [[#6](/RenanBasilio/TrabalhosCBD/issues/6)][[#7](/RenanBasilio/TrabalhosCBD/issues/7)][[#8](/RenanBasilio/TrabalhosCBD/issues/8)]
 
-* Um conjunto de registros sem quaisquer relações entre os valores dos seus campos. No caso do SELECT a cláusula seria “WHERE campo IN (conjunto de valores)”.
+* Um conjunto de registros sem quaisquer relações entre os valores dos seus campos. No caso do SELECT a cláusula seria “WHERE campo IN (conjunto de valores)”. [[#9](/RenanBasilio/TrabalhosCBD/issues/9)][[#10](/RenanBasilio/TrabalhosCBD/issues/10)][[#11](/RenanBasilio/TrabalhosCBD/issues/11)]
 
-* Um conjunto de registros cujos valores de um dos seus campos (chave ou não) pertencem a uma “faixa de valores”. No caso do SELECT a cláusula seria “WHERE campo BETWEEN v_inicial AND v_final”. O campo pode ser chave ou não. No caso do Hash, considere se a função escolhida mantém ou não a ordenação pelo campo/key de hash.
+* Um conjunto de registros cujos valores de um dos seus campos (chave ou não) pertencem a uma “faixa de valores”. No caso do SELECT a cláusula seria “WHERE campo BETWEEN v_inicial AND v_final”. O campo pode ser chave ou não. No caso do Hash, considere se a função escolhida mantém ou não a ordenação pelo campo/key de hash. [[#12](/RenanBasilio/TrabalhosCBD/issues/12)][[#13](/RenanBasilio/TrabalhosCBD/issues/13)][[#14](/RenanBasilio/TrabalhosCBD/issues/14)]
 
-* Um conjunto de registros cujos valores de um, ou no máximo dois, de seus campos sejam valor fixos. Exemplo, seria “SELECT…WHERE sexo=’F’ AND uf=’RJ’.
+* Um conjunto de registros cujos valores de um, ou no máximo dois, de seus campos sejam valor fixos. Exemplo, seria “SELECT…WHERE sexo=’F’ AND uf=’RJ’. [[#15](/RenanBasilio/TrabalhosCBD/issues/15)][[#16](/RenanBasilio/TrabalhosCBD/issues/16)][[#17](/RenanBasilio/TrabalhosCBD/issues/17)]
 
 
-No caso específico da operação de INSERT, ainda temos a operação de inserção da totalidade dos dados de uma relação.
+No caso específico da operação de INSERT, ainda temos a operação de inserção da totalidade dos dados de uma relação. [[#18](/RenanBasilio/TrabalhosCBD/issues/18)]
 
 
 Todos os arquivos, em qualquer dos tipos de organização, deverá ter um HEAD contendo informações gerais, tais como, esquema dos registros, tamanhos e localizações relativas dos campos e do registro como um todo (em particular, quando for o caso, ponteiro para as listas, tais como a lista de registros deletados) e timestamps de criação e alteração [[#5](/RenanBasilio/TrabalhosCBD/issues/5)].
