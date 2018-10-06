@@ -1,13 +1,4 @@
-# Lista 02: Organização de Arquivos de Registros de SGBDR
-
-UFRJ   - Universidade Federal do Rio de Janeiro  
-DMA/IM - Departamento de Matemática Aplicada do Inst. Matemática  
-COS640: Construção de Banco de Dados - 2018.02  
-Prof. Milton Ramirez
-
 Data de Entrega: 10 de Outubro de 2018
-
-## Especificação
 
 Desenvolver uma banca de teste para a comparação de desempenho entre as três organizações básicas de “arquivos de registros” (file of records) usadas pelos SGBD Relacionais. Os indicadores de desempenho a serem levantados serão: (i) “total de blocos de memória utilizada” pelo arquivo de registros e pelas eventuais estruturas de apoio” e (ii) “o números de blocos acessados” para realizar cada umas das operações de DQL e DML especificadas abaixo. Essa medidas darão uma indicação indireta a respeito do espaço e tempo de acesso utilizados.
 
