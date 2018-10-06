@@ -5,6 +5,8 @@ Desenvolver uma banca de teste para a comparação de desempenho entre as três 
 
 A base de dados a ser utilizada nos teste será a das Eleições Brasileiras de ano de 2018. Essa base de dados pode ser encontrada em formato CSV (ou TXT) no ”Repositório de Dados Eleitorais” do TSE, na aba “Eleitorado”, subconjunto “Atual”. Recomendamos a utilização da base de Eleitores e de Candidatos.
 
+A base escolhida por nosso grupo para ser utilizada foi a de [candidatos](http://agencia.tse.jus.br/estatistica/sead/odsele/consulta_cand/consulta_cand_2018.zip).
+
 
 As três organizações básica de arquivos de registros a serem comparadas são: (i) “Heap”, (ii) “Ordenada” e (iii) “Hash”. Para essas duas últimas organizações, devem ser comparadas as duas possibilidades de escolha do “campo de ordenação/hash”, ou seja, a que utiliza um campo “chave” para ordenação/hash (aquela que “não” admite repetição de valores do campo de ordenação entre os registros no arquivo) e a que utiliza um campo “não chave” para ordenação/hash (ou seja, aquela que admite repetição de valores entre os registros). A organização baseada em Hash pode utilizar uma função básica do tipo “valor do campo” módulo “tamanho da tabela de hash”.
 
